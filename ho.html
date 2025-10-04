@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thailand Open ROS & Smart Robot 2025 — Presentation</title>
+  <meta name="description" content="สรุปผลงาน Home Robot จากการแข่งขัน Thailand Open ROS & Smart Robot Competition 2025" />
+
+  <style>
+    :root{
+      --bg:#f5f5f5;
+      --text:#111;
+      --muted:#555;
+      --card:#fff;
+      --border:#ccc;
+      --max-width:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box;}
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--text);}
+    a{text-decoration:none;color:inherit;}
+
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px;}
+
+    header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:20px;}
+    .brand h1{margin:0;font-size:20px;}
+    nav a{color:var(--muted);margin-left:16px;font-size:14px;}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:28px;align-items:start;margin-top:20px;} /* ใช้ 1 คอลัมน์ เพื่อวิดีโอเต็ม width */
+    .card{background:var(--card);padding:20px;border-radius:10px;border:1px solid var(--border);}
+    .intro h2{margin:0 0 12px 0;font-size:24px;}
+    .intro p{color:var(--muted);line-height:1.6;}
+
+    /* video responsive 16:9 */
+    .video-wrap{
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 */
+      border-radius:8px;
+      overflow:hidden;
+      background:#000;
+    }
+    .video-wrap iframe{
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border:0;
+    }
+
+    .section{margin-top:24px;}
+    ul.learn{list-style:none;padding:0;margin:0;}
+    ul.learn li{background:#f9f9f9;padding:10px;border-radius:8px;margin-bottom:8px;color:var(--muted);}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:6px;}
+
+    footer{margin-top:32px;padding:16px 0;color:var(--muted);text-align:center;}
+
+    @media (max-width:980px){.video-wrap iframe{height:100%;} .gallery{grid-template-columns:repeat(2,1fr);}}
+    @media (max-width:640px){.brand h1{font-size:16px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Presentation Thailand Open — ROS & Smart Robot 2025</h1>
+      </div>
+      <nav>
+        <a href="#about">เกี่ยวกับ</a>
+        <a href="#learn">สิ่งที่ได้เรียนรู้</a>
+        <a href="#video">วิดีโอ</a>
+        <a href="#gallery">รูปภาพ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <!-- Intro -->
+        <div class="card intro">
+          <h2>Home Robot — โครงการแข่งขัน</h2>
+          <p>ผมได้เข้าร่วมการแข่งขัน <strong>Home Robot</strong> ในงาน <em>Thailand Open ROS and Smart Robot Competition 2025</em> โดยใช้ระบบ <strong>ROS</strong> ในการจำลองและควบคุมหุ่นยนต์ </p>
+
+          <div class="section">
+            <h3 class="muted">สรุปผลงานสั้น ๆ</h3>
+            <p class="muted">พัฒนาหุ่นยนต์สำหรับทำงานในบ้าน สามารถจำลองการนำทางและปฏิสัมพันธ์กับสิ่งของพื้นฐานใน Gazebo พร้อมระบบควบคุมผ่าน ROS topics และ services</p>
+          </div>
+        </div>
+
+        <!-- Video -->
+        <div class="card">
+          <h3 style="margin-top:0" id="video">วิดีโอพรีเซนต์</h3>
+          <div class="video-wrap">
+            <iframe 
+              src="https://drive.google.com/file/d/10mY7_KJx-boqiAC_LoeBYbVigkYYq5w7/preview" 
+              title="Presentation" 
+              allow="autoplay; encrypted-media" 
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Learnings -->
+      <section id="learn" class="section card">
+        <h3 style="margin-top:0">สิ่งที่ได้เรียนรู้จากการแข่งขัน</h3>
+        <ul class="learn">
+          <li>การใช้งาน ROS สำหรับการสื่อสารระหว่างโหนด</li>
+          <li>การจำลองสภาพแวดล้อมและหุ่นยนต์ใน Gazebo</li>
+          <li>การพัฒนาแผนที่และการนำทาง (mapping & navigation)</li>
+          <li>การดีบักและการวิเคราะห์ log</li>
+          <li>การออกแบบการทำงานเป็นทีมและจัดการเวลา</li>
+        </ul>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery" class="section">
+        <h3>รูปภาพ / สกรีนช็อต</h3>
+        <div class="card gallery">
+          <img src="IMG_2890.jpeg" alt="screenshot1" />
+          <img src="IMG_2891.jpeg" alt="screenshot2" />
+          <img src="IMG_2893.jpeg" alt="screenshot3" />
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section card">
+        <h3 style="margin-top:0">เกี่ยวกับกิจกรรม</h3>
+        <p class="muted">Thailand Open ROS and Smart Robot Competition 2025 เป็นการแข่งขันที่จัดโดยคณะวิศวกรรมศาสตร์ มหาวิทยาลัยเกษตรศาสตร์ สนับสนุนนิสิตนักศึกษาและผู้สนใจพัฒนาทักษะด้านหุ่นยนต์และ ROS</p>
+      </section>
+    </main>
+
+    <footer>
+      <small>สร้างโดย: ผู้เข้าแข่งขัน นายชยพล กฤตติขจรกุล</small>
+    </footer>
+  </div>
+</body>
+</html>
